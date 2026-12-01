@@ -59,22 +59,6 @@ export const nav = [
 
 export const upcomingOpenHouses = [
   {
-    date: 'November 21, 2026',
-    weekday: 'Saturday',
-    time: '1:00 – 4:00 pm',
-    title: 'November Open House',
-    text: 'The last November visit of the year. Indoor layouts running, weather permitting for the garden railway, and plenty of time to talk trains with our volunteers.',
-    image: '/images/layout-o.jpg',
-  },
-  {
-    date: 'December 12, 2026',
-    weekday: 'Saturday',
-    time: '1:00 – 4:00 pm',
-    title: 'Friends of Boothe',
-    text: 'We will be open in conjunction with the Friends of Boothe event. Come see the trains from 1 to 4 pm. Admission is always free.',
-    image: '/images/gallery-02.jpg',
-  },
-  {
     date: 'December 19, 2026',
     weekday: 'Saturday',
     time: '1:00 – 4:00 pm',
@@ -267,8 +251,7 @@ export const calendar = {
     { when: 'September 11, 2026', what: 'Trains at Twilight 5, Friday 7:00–9:30 pm', past: true },
     { when: 'September 19', what: 'Post-season Open House, 1–4 pm', past: true },
     { when: 'October 17', what: 'Post-season Open House, 1–4 pm', past: true },
-    { when: 'November 21', what: 'Open House, 1–4 pm' },
-    { when: 'December 12', what: 'Open House with the Friends of Boothe event, 1–4 pm' },
+    { when: 'November 21', what: 'Open House, 1–4 pm', past: true },
     { when: 'December 19', what: 'Holiday Open House, 1–4 pm. Santa arrives at 2 pm' },
   ],
 }
@@ -385,7 +368,7 @@ export const faqs = [
   },
   {
     q: 'When are you open?',
-    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. The last 2026 dates are November 21, December 12, and December 19, 1 pm to 4 pm. December 12 is open with the Friends of Boothe event.',
+    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. Our last open house of 2026 is December 19, 1 pm to 4 pm.',
   },
   {
     q: 'Where are you located?',

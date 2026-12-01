@@ -167,7 +167,7 @@ export default function Header() {
               </div>
             ))}
             <Link to="/visit" className="mt-2 w-full btn-gold">
-              Holiday Open Houses
+              Holiday Open House
             </Link>
             <a href={`mailto:${site.email}`} className="btn-ghost mt-2 w-full">
               Email BMRS
