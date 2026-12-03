@@ -307,11 +307,6 @@ export const gallery = [
 
 export const sponsors = [
   {
-    name: 'Exclusively Micros! LLC',
-    contact: 'ed@em-llc.com',
-    detail: 'Website & consulting services. Over 30 years of software design, website hosting, and consulting for education and small business.',
-  },
-  {
     name: 'Houseworks Home Inspections LLC',
     contact: 'jminspect@att.net',
     phone: '203-375-9800',
@@ -323,7 +318,9 @@ export const sponsors = [
   },
   {
     name: 'Pistey Funeral Home Inc.',
-    contact: 'Ray Pistey',
+    detail: '2611 Main St, Stratford, CT 06615',
+    phone: '203-378-2213',
+    href: 'https://www.pisteyfuneralhome.com/',
   },
   {
     name: 'Lloyd Ralston Gallery Inc.',
@@ -361,8 +358,29 @@ export const sponsors = [
     name: 'The Estate of John Aksamit',
   },
   {
-    name: 'The Milford Bank',
-    detail: 'Proud sponsor of Trains at Twilight.',
+    name: 'Morizio Law Firm',
+    detail: '6580 Main St Ste 200, Stratford, CT 06614',
+    contact: 'info@moriziolawfirm.com',
+    phone: '203-386-1433',
+    href: 'https://www.moriziolawfirm.com/',
+  },
+  {
+    name: 'Paradise Pizza',
+    detail: '3610 Main St, Stratford, CT 06614',
+    phone: '203-377-0476',
+    href: 'https://www.paradisepizzastratford.com/',
+  },
+  {
+    name: 'Vicki Soto',
+    detail: '2420 Main St Unit 9, Stratford, CT 06614',
+    contact: 'teamvickisoto4@gmail.com',
+    href: 'https://www.teamvickisoto.com/scholarships',
+  },
+  {
+    name: 'TNA Web Design',
+    contact: 'tnawebdesignct@gmail.com',
+    phone: '203-767-3706',
+    href: 'https://www.tnawebdesign.com/',
   },
 ]
 

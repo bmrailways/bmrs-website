@@ -1,6 +1,10 @@
 import PageHero from '../components/PageHero'
 import { sponsors } from '../data/site'
 
+const infoCount = (sponsor) => ['detail', 'contact', 'phone', 'href'].filter((key) => sponsor[key]).length
+
+const sortedSponsors = [...sponsors].sort((a, b) => infoCount(b) - infoCount(a))
+
 export default function SponsorsPage() {
   return (
     <>
@@ -12,7 +16,7 @@ export default function SponsorsPage() {
       />
       <section className="mx-auto max-w-7xl px-4 py-16 lg:px-6">
         <div className="grid gap-5 md:grid-cols-2">
-          {sponsors.map((sponsor) => (
+          {sortedSponsors.map((sponsor) => (
             <article key={sponsor.name} className="ticket-card p-6">
               <h2 className="font-display text-2xl uppercase tracking-wide">{sponsor.name}</h2>
               {sponsor.detail && <p className="mt-3 text-sm leading-6 text-navy/75">{sponsor.detail}</p>}
