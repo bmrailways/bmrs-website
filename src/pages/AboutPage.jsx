@@ -11,7 +11,7 @@ export default function AboutPage() {
         image="/images/gallery-03.jpg"
         kicker="All aboard"
         title="A welcome from our president"
-        text="Welcome to the Boothe Memorial Railway Society holiday open houses. We hope to see you December 12 and December 19."
+        text="Thank you for a wonderful 2026 at the Boothe Memorial Railway Society. See you in 2027!"
       />
       <section className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-2 lg:px-6">
         <div className="prose-bmrs text-lg leading-8 text-navy/80">

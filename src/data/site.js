@@ -3,6 +3,7 @@ export const site = {
   shortName: 'BMRS',
   tagline: 'The Railroad Museum at Boothe Park',
   email: 'bmrailways@gmail.com',
+  mailingListEmail: 'abigailgb@snet.net',
   phoneNote: 'For questions or info, email us anytime.',
   address: '5800 Main Street, Putney, Stratford, CT',
   mailingAddress: 'BMRS c/o Don Masso, 897 Nichols Ave, Stratford, CT 06614',
@@ -57,24 +58,17 @@ export const nav = [
   { to: '/contact', label: 'Contact' },
 ]
 
-export const upcomingOpenHouses = [
-  {
-    date: 'December 12, 2026',
-    weekday: 'Saturday',
-    time: '1:00 – 4:00 pm',
-    title: 'Friends of Boothe',
-    text: 'We will be open in conjunction with the Friends of Boothe event. Come see the trains from 1 to 4 pm. Admission is always free.',
-    image: '/images/gallery-02.jpg',
-  },
-  {
-    date: 'December 19, 2026',
-    weekday: 'Saturday',
-    time: '1:00 – 4:00 pm',
-    title: 'Holiday Open House',
-    text: 'Our last open house of 2026. Santa arrives at 2 pm. Come for Christmas-season trains, indoor layouts, and a festive afternoon at Boothe Park. Admission is always free.',
-    image: '/images/outreach-holiday.jpg',
-  },
-]
+export const santaVisit = {
+  date: 'December 19, 2026',
+  title: 'Santa’s visit was a huge success',
+  text: 'Santa’s visit to the museum on December 19, 2026 was a huge success. He arrived in style on a Stratford fire truck. Each child got to greet him and have their picture taken, and went home with a candy cane and a small goodie bag. Thank you to everyone who came out, and to the Stratford Fire Department for the ride!',
+  photos: [
+    { src: '/images/santa-2026-firetruck.jpg', alt: 'Families wave as Santa arrives on Stratford Engine 4' },
+    { src: '/images/santa-2026-arrives.jpg', alt: 'Santa waves from the fire truck door' },
+    { src: '/images/santa-2026-greeting.jpg', alt: 'A child greets Santa beside the fire truck' },
+    { src: '/images/santa-2026-crowd.jpg', alt: 'Santa surrounded by children and families at Boothe Park' },
+  ],
+}
 
 export const twilight = {
   name: 'Trains at Twilight 5',
@@ -243,26 +237,9 @@ export const outreachEvents = [
 
 export const calendar = {
   hours: 'Open House hours are 1 pm to 4 pm, unless otherwise noted.',
-  note: 'We may plan additional dates or special events. Add your email to our mailing list to receive notices of special openings.',
+  note: 'Our 2027 open house dates are coming soon. Add your email to our mailing list to hear about them first.',
   workNights:
     'Typically, the 2nd and 4th Wednesday of each month are designated as work nights at BMRS. Members attend to clean our museum, make repairs and upgrades, and discuss new ideas and plans. Hours: 6:30 pm to 8:30 pm. Adult visitors and model train hobbyists are informally invited, but layouts may be under repair and many trains may not be running.',
-  season: [
-    { when: 'May 17, 2026', what: 'Sunday Open House, 12–5 pm. Boothe Park Opening Day!', past: true },
-    { when: 'May 23, 2026', what: 'Closed for Memorial Day weekend', past: true },
-    { when: 'May 30, 2026', what: 'Open House, 1–4 pm', past: true },
-    { when: 'June 6, 13, 20, 27', what: 'Saturday Open Houses, 1–4 pm', past: true },
-    { when: 'July 4 weekend', what: 'Closed for Independence Day weekend', past: true },
-    { when: 'July 11, 18, 25', what: 'Saturday Open Houses, 1–4 pm', past: true },
-    { when: 'July 12, 19, 26', what: 'Sunday Open Houses, 1–4 pm', past: true },
-    { when: 'August 1, 8, 15, 22, 29', what: 'Saturday Open Houses, 1–4 pm', past: true },
-    { when: 'September 5, 2026', what: 'Closed for Labor Day weekend', past: true },
-    { when: 'September 11, 2026', what: 'Trains at Twilight 5, Friday 7:00–9:30 pm', past: true },
-    { when: 'September 19', what: 'Post-season Open House, 1–4 pm', past: true },
-    { when: 'October 17', what: 'Post-season Open House, 1–4 pm', past: true },
-    { when: 'November 21', what: 'Open House, 1–4 pm', past: true },
-    { when: 'December 12', what: 'Open House with the Friends of Boothe event, 1–4 pm' },
-    { when: 'December 19', what: 'Holiday Open House, 1–4 pm. Santa arrives at 2 pm' },
-  ],
 }
 
 export const videos = [
@@ -290,6 +267,9 @@ export const videos = [
 ]
 
 export const gallery = [
+  '/images/holiday-2026-new-haven.jpg',
+  '/images/holiday-2026-church.jpg',
+  '/images/holiday-2026-garden.jpg',
   '/images/gallery-01.jpg',
   '/images/gallery-02.jpg',
   '/images/gallery-03.jpg',
@@ -395,7 +375,7 @@ export const faqs = [
   },
   {
     q: 'When are you open?',
-    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. Our last open houses of 2026 are December 12 and December 19, 1 pm to 4 pm. December 12 is open with the Friends of Boothe event.',
+    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. Our 2026 season has wrapped up, and 2027 dates will be posted soon. See you in 2027!',
   },
   {
     q: 'Where are you located?',
