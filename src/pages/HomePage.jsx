@@ -26,6 +26,9 @@ export default function HomePage() {
             <Link to="/media" className="btn-ghost">
               Videos & pics
             </Link>
+            <Link to="/caboose/funding" className="btn-ghost">
+              Donate
+            </Link>
           </div>
         </div>
       </section>

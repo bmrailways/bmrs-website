@@ -22,6 +22,13 @@ export default function VisitPage() {
           <p className="section-kicker">Open houses</p>
           <h2 className="mt-3 font-display text-3xl uppercase tracking-[0.08em]">2027 dates coming soon</h2>
           <p className="mt-4 max-w-3xl leading-7 text-navy/80">{calendar.note}</p>
+          <p className="mt-4 text-sm text-navy/70">
+            Admission is always free. If you’d like to support the museum,{' '}
+            <Link to="/caboose/funding" className="font-semibold text-barn">
+              you can donate with Venmo
+            </Link>
+            .
+          </p>
         </div>
         <p className="mt-6 text-sm text-navy/70">
           Looking back:{' '}

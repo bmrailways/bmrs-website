@@ -19,8 +19,8 @@ const cards = [
   },
   {
     to: '/caboose/funding',
-    title: 'Funding',
-    text: 'As a nonprofit charitable organization, funding our museum is challenging. Admission is always free. Donations keep our trains running.',
+    title: 'Funding & Donate',
+    text: 'As a nonprofit charitable organization, funding our museum is challenging. Admission is always free. Donations keep our trains running, and you can donate with Venmo.',
   },
   {
     to: '/caboose/stem',

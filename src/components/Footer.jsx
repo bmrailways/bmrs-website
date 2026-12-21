@@ -46,6 +46,9 @@ export default function Footer() {
             <Link className="hover:text-gold" to="/join">
               Become a member
             </Link>
+            <a className="hover:text-gold" href={site.venmo} target="_blank" rel="noreferrer">
+              Donate with Venmo
+            </a>
           </div>
         </div>
       </div>

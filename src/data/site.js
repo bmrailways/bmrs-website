@@ -15,6 +15,8 @@ export const site = {
   mapsEmbed:
     'https://maps.google.com/maps?q=5800%20Main%20Street%20Stratford%20CT%2006614&t=&z=15&ie=UTF8&iwloc=&output=embed',
   membershipPdf: '/docs/BMRS-Application.pdf',
+  venmo: 'https://venmo.com/u/traindon7',
+  venmoQr: '/images/venmo-qr.png',
   social: {
     facebook: 'https://www.facebook.com/Boothe-Memorial-Railway-Society-180409186656',
     instagram: 'https://www.instagram.com/bmrailways',
@@ -49,7 +51,7 @@ export const nav = [
     children: [
       { to: '/caboose/faqs', label: 'FAQs' },
       { to: '/caboose/links', label: 'Links' },
-      { to: '/caboose/funding', label: 'Funding' },
+      { to: '/caboose/funding', label: 'Funding & Donate' },
       { to: '/caboose/stem', label: 'STEM' },
       { to: '/caboose/workshop', label: 'Workshop' },
     ],

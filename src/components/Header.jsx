@@ -172,6 +172,9 @@ export default function Header() {
             <a href={`mailto:${site.email}`} className="btn-ghost mt-2 w-full">
               Email BMRS
             </a>
+            <Link to="/caboose/funding" className="btn-ghost mt-2 w-full">
+              Donate
+            </Link>
           </div>
         </div>
       )}

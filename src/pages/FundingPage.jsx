@@ -28,6 +28,18 @@ export default function FundingPage() {
             </Link>
           </div>
         </div>
+        <div className="ticket-card mt-8 grid items-center gap-6 p-5 sm:grid-cols-[1fr_180px] sm:p-8">
+          <div>
+            <p className="section-kicker">Donate with Venmo</p>
+            <p className="mt-3 leading-8 text-navy/80">
+              If you’d like to support the museum, you can donate any amount through Venmo. Tap the button on your phone, or scan the code with your phone’s camera.
+            </p>
+            <a href={site.venmo} target="_blank" rel="noreferrer" className="btn-primary mt-6">
+              Donate with Venmo
+            </a>
+          </div>
+          <img src={site.venmoQr} alt="Venmo QR code for donations to BMRS" className="mx-auto w-44 sm:w-full" />
+        </div>
       </section>
     </>
   )
