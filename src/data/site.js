@@ -60,17 +60,24 @@ export const nav = [
   { to: '/contact', label: 'Contact' },
 ]
 
-export const santaVisit = {
-  date: 'December 19, 2026',
-  title: 'Santa’s visit was a huge success',
-  text: 'Santa’s visit to the museum on December 19, 2026 was a huge success. He arrived in style on a Stratford fire truck. Each child got to greet him and have their picture taken, and went home with a candy cane and a small goodie bag. Thank you to everyone who came out, and to the Stratford Fire Department for the ride!',
-  photos: [
-    { src: '/images/santa-2026-firetruck.jpg', alt: 'Families wave as Santa arrives on Stratford Engine 4' },
-    { src: '/images/santa-2026-arrives.jpg', alt: 'Santa waves from the fire truck door' },
-    { src: '/images/santa-2026-greeting.jpg', alt: 'A child greets Santa beside the fire truck' },
-    { src: '/images/santa-2026-crowd.jpg', alt: 'Santa surrounded by children and families at Boothe Park' },
-  ],
-}
+export const upcomingOpenHouses = [
+  {
+    date: 'January 16, 2027',
+    weekday: 'Saturday',
+    time: '1:00 – 4:00 pm',
+    title: 'January Open House',
+    text: 'Our first open house of 2027. Come in from the cold to see the indoor layouts running and talk trains with our volunteers. Admission is always free.',
+    image: '/images/layout-o.jpg',
+  },
+  {
+    date: 'February 20, 2027',
+    weekday: 'Saturday',
+    time: '1:00 – 4:00 pm',
+    title: 'February Open House',
+    text: 'From November to April we open the third Saturday of the month. Stop by, stay as long as you like, and bring the whole family. Admission is always free.',
+    image: '/images/layout-ho.jpg',
+  },
+]
 
 export const twilight = {
   name: 'Trains at Twilight 5',
@@ -239,9 +246,25 @@ export const outreachEvents = [
 
 export const calendar = {
   hours: 'Open House hours are 1 pm to 4 pm, unless otherwise noted.',
-  note: 'Our 2027 open house dates are coming soon. Add your email to our mailing list to hear about them first.',
+  note: 'We may plan additional dates or special events. Add your email to our mailing list to receive notices of special openings.',
   workNights:
     'Typically, the 2nd and 4th Wednesday of each month are designated as work nights at BMRS. Members attend to clean our museum, make repairs and upgrades, and discuss new ideas and plans. Hours: 6:30 pm to 8:30 pm. Adult visitors and model train hobbyists are informally invited, but layouts may be under repair and many trains may not be running.',
+  season: [
+    { when: 'January 16', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'February 20', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'March 20', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'April 17', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'May 16', what: 'Special Sunday Open House for Boothe Park Opening Day!' },
+    { when: 'May 22', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'June 5, 12, 19, 26', what: 'Saturday Open Houses, 1–4 pm' },
+    { when: 'July 10, 17, 24, 31', what: 'Saturday Open Houses, 1–4 pm' },
+    { when: 'August 7, 14, 21, 28', what: 'Saturday Open Houses, 1–4 pm' },
+    { when: 'September 10', what: 'Trains at Twilight, Friday evening' },
+    { when: 'September 18', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'October 16', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'November 20', what: 'Saturday Open House, 1–4 pm' },
+    { when: 'December 18', what: 'Saturday Open House, 1–4 pm' },
+  ],
 }
 
 export const videos = [
@@ -269,9 +292,6 @@ export const videos = [
 ]
 
 export const gallery = [
-  '/images/holiday-2026-new-haven.jpg',
-  '/images/holiday-2026-church.jpg',
-  '/images/holiday-2026-garden.jpg',
   '/images/gallery-01.jpg',
   '/images/gallery-02.jpg',
   '/images/gallery-03.jpg',
@@ -285,6 +305,13 @@ export const gallery = [
   '/images/gallery-10.jpg',
   '/images/gallery-11.jpg',
   '/images/gallery-12.jpg',
+  '/images/holiday-2026-garden.jpg',
+  '/images/holiday-2026-new-haven.jpg',
+  '/images/holiday-2026-church.jpg',
+  '/images/santa-2026-firetruck.jpg',
+  '/images/santa-2026-arrives.jpg',
+  '/images/santa-2026-greeting.jpg',
+  '/images/santa-2026-crowd.jpg',
 ]
 
 export const sponsors = [
@@ -377,7 +404,7 @@ export const faqs = [
   },
   {
     q: 'When are you open?',
-    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. Our 2026 season has wrapped up, and 2027 dates will be posted soon. See you in 2027!',
+    a: 'During the summer we are open on Saturdays from 1 pm to 4 pm. From November to April we open the 3rd Saturday of the month, weather permitting. Our next open house is Saturday, January 16, 2027, 1 pm to 4 pm. See the Visit page for all 2027 dates, including Trains at Twilight on Friday, September 10.',
   },
   {
     q: 'Where are you located?',

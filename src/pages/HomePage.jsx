@@ -2,14 +2,13 @@ import { Link } from 'react-router-dom'
 import NewsletterForm from '../components/NewsletterForm'
 import RecognitionSection from '../components/RecognitionSection'
 import ReviewsSection from '../components/ReviewsSection'
-import SantaVisitSection from '../components/SantaVisitSection'
-import { gallery, layouts, site } from '../data/site'
+import { gallery, layouts, site, upcomingOpenHouses } from '../data/site'
 
 export default function HomePage() {
   return (
     <>
       <section className="relative min-h-[70svh] overflow-hidden bg-night text-cream sm:min-h-[88vh]">
-        <img src="/images/hero-twilight.jpg" alt="Holiday lights on the Railroad Museum at Boothe Park" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/images/hero-twilight.jpg" alt="The Railroad Museum at Boothe Park lit up at night" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-night/70 via-night/50 to-night/90" />
         <div className="relative mx-auto flex min-h-[70svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-24 sm:min-h-[88vh] sm:pb-16 sm:pt-28 lg:px-6">
           <p className="section-kicker !text-gold">Stratford, CT · Admission always free</p>
@@ -17,16 +16,16 @@ export default function HomePage() {
             The Railroad Museum at Boothe Park
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-cream/90">
-            See you in 2027! Our 2026 season has wrapped up. Thank you to everyone who visited the trains this year. Our 2027 open house dates are coming soon.
+            Indoor and outdoor model railroads, volunteer-built scenery, and a nighttime event Stratford talks about all year long. Our next open house is Saturday, January 16, 1 to 4 pm.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#santa" className="btn-gold">
-              Santa’s visit recap
-            </a>
+            <Link to="/visit" className="btn-gold">
+              Next open house · Jan 16
+            </Link>
             <Link to="/media" className="btn-ghost">
               Videos & pics
             </Link>
-            <Link to="/caboose/funding" className="btn-ghost">
+            <Link to="/caboose/funding" className="btn-primary">
               Donate
             </Link>
           </div>
@@ -48,13 +47,42 @@ export default function HomePage() {
             <p className="mt-2 text-sm text-cream/75">Videos and live cameras. Click the red LIVE label.</p>
           </a>
           <Link to="/visit" className="bg-navy-700 px-6 py-8 transition hover:bg-navy-500">
-            <p className="font-display text-2xl tracking-wide text-white">See you in 2027</p>
-            <p className="mt-2 text-sm text-cream/75">2027 open house dates coming soon.</p>
+            <p className="font-display text-2xl tracking-wide text-white">2027 Open Houses</p>
+            <p className="mt-2 text-sm text-cream/75">Saturdays 1–4 pm · Next: Jan 16, Feb 20, Mar 20</p>
           </Link>
         </div>
       </section>
 
-      <SantaVisitSection id="santa" />
+      <section className="mx-auto max-w-7xl px-4 py-16 lg:px-6 lg:py-24">
+        <p className="section-kicker">Come visit</p>
+        <h2 className="mt-3 font-display text-4xl uppercase tracking-[0.08em] text-navy sm:text-5xl">Upcoming open houses</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-8 text-navy/80">
+          From November through April we open on the third Saturday of the month from 1 to 4 pm. Summer Saturdays start in June.
+        </p>
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+          {upcomingOpenHouses.map((event) => (
+            <article key={event.date} className="ticket-card overflow-hidden lg:grid lg:grid-cols-2">
+              <img src={event.image} alt={event.title} className="h-52 w-full object-cover lg:h-full" />
+              <div className="p-6">
+                <p className="text-xs uppercase tracking-[0.22em] text-barn">{event.weekday}</p>
+                <h3 className="mt-2 font-display text-3xl uppercase tracking-wide">{event.title}</h3>
+                <p className="mt-2 font-semibold text-barn">
+                  {event.date} · {event.time}
+                </p>
+                <p className="mt-3 text-sm leading-6 text-navy/75">{event.text}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link to="/visit" className="btn-primary">
+            Full 2027 calendar
+          </Link>
+          <Link to="/layouts" className="inline-flex items-center text-sm font-semibold uppercase tracking-[0.14em] text-barn">
+            See the layouts →
+          </Link>
+        </div>
+      </section>
 
       <section className="bg-parchment">
         <div className="mx-auto max-w-7xl px-4 py-16 lg:px-6 lg:py-24">
@@ -111,7 +139,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="section-kicker !text-gold">From the park</p>
-              <h2 className="mt-3 font-display text-4xl uppercase tracking-[0.08em] text-white">Lights, trains, and the holidays</h2>
+              <h2 className="mt-3 font-display text-4xl uppercase tracking-[0.08em] text-white">Lights, trains, and twilight</h2>
             </div>
             <Link to="/media" className="text-sm font-semibold uppercase tracking-[0.14em] text-gold">
               Videos & pics →
